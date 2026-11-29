@@ -8,7 +8,8 @@
     "compile": "compact compile contract/feedback.compact contract/managed/feedback",
     "test": "vitest run",
     "ui:dev": "npm run dev -w course-feedback-ui",
-    "ui:build": "npm run build -w course-feedback-ui"
+    "ui:build": "npm run build -w course-feedback-ui",
+    "demo": "esbuild demo/run-demo.ts --bundle --packages=external --platform=node --format=esm --outfile=demo/.demo.mjs --log-level=error && node demo/.demo.mjs"
   },
   "dependencies": {
     "@midnight-ntwrk/compact-runtime": "0.16.0"

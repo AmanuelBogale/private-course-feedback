@@ -59,6 +59,15 @@ Expected result: 8 passing tests. They check that:
 - ratings outside 1 to 5 are rejected
 - the review does not put the student's enrolled key or secret on the ledger
 
+## Run the demo (no wallet needed)
+
+```
+npm run compile
+npm run demo
+```
+
+It runs the compiled contract step by step in Midnight's local simulator: it enrolls students, accepts reviews, and rejects a second review, a student who was never enrolled, and a stolen membership path. The simulator runs the contract logic without generating zero-knowledge proofs. The web app below does that through the wallet and the proof server.
+
 ## Run the web app on Midnight Preprod
 
 You need the Lace wallet with a Midnight account on Preprod, funded with test tokens (tNIGHT from the faucet, then "Generate tDUST"), and Docker.
